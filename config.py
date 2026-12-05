@@ -7,7 +7,7 @@ ROOT = Path(__file__).parent.resolve()
 YOUTUBE_CLIENTS: list[str] = ["default", "-web_safari"]
 YOUTUBE_PLAYER_JS_VERSION: list[str] = ["actual"]
 GIST_CONFIG_URL: str = (
-    "https://raw.githubusercontent.com/YehiaEhab17/music-remover/main/ytdlp-config.json"
+    "https://raw.githubusercontent.com/thatPine17/music-remover/main/ytdlp-config.json"
 )
 
 
