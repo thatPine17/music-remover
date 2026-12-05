@@ -6,6 +6,16 @@ A PyQt6 desktop app that strips vocals/music from video files, powered by
 [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) and the
 UVR MDX-Net ONNX model.
 
+> **AI usage disclaimer:** I created the core functionality myself, and it was later
+> extended with the aid of an LLM. A refactor is currently in progress to rewrite
+> that code by hand.
+
+![Main window](docs/screenshots/main.png)
+
+| Link dialog | Settings |
+|---|---|
+| ![Link dialog](docs/screenshots/link.png) | ![Settings](docs/screenshots/settings.png) |
+
 ## Features
 
 - **Local files**: process one or more video files from disk.
